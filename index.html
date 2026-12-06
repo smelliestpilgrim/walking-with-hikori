@@ -71,6 +71,21 @@
         color: var(--ink-soft);
         font-size: 1.02rem;
       }
+      .ai-line {
+        margin: 10px 0 0;
+        color: var(--accent);
+        font-size: 1.05rem;
+        font-weight: 700;
+      }
+      .ai-note {
+        background: var(--band);
+        color: var(--band-ink);
+        border-radius: 6px;
+        padding: 22px 20px;
+        margin-top: 28px;
+      }
+      .ai-note h2 { margin: 0 0 8px; font-size: 1.3rem; font-weight: 800; }
+      .ai-note p { margin: 0; color: var(--band-soft); font-size: 1rem; }
       .episodes { margin-top: 34px; }
       .episode {
         background: var(--surface);
@@ -173,7 +188,13 @@
         <div class="hero-text">
           <h1>Walking with Hikori</h1>
           <p class="tagline">A romance on the Camino. Three people, one road, 780 km.</p>
+          <p class="ai-line">An AI podcast based on 34 'real' wild caminos</p>
         </div>
+      </section>
+
+      <section class="ai-note" aria-label="Made with AI">
+        <h2>Made with AI</h2>
+        <p>Every voice in this podcast is AI &mdash; Hikori, James and Claire, all of them. The walks are real. James has walked 34 Caminos, thousands of kilometres on his own feet, and this story comes from those walks. The AI gives it a voice. Nothing hidden.</p>
       </section>
 
       <section class="episodes" id="episodes" aria-label="Episodes">
